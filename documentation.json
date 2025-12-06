@@ -1,0 +1,95 @@
+{
+  "name": "Sahyadri College Documentation",
+  "initialRoute": "introduction",
+  "colors": {
+    "light": {
+      "brand": "#24346c",
+      "heading": "#1a1a1a",
+      "text": "#374151"
+    },
+    "dark": {
+      "brand": "#4a5d8a",
+      "heading": "#f2f2f2",
+      "text": "#c1c1c1"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "icon": "book",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "icon": "rocket",
+            "pages": [
+              {
+                "title": "Introduction",
+                "path": "introduction",
+                "icon": "star"
+              }
+            ]
+          },
+          {
+            "group": "Academic Programs",
+            "icon": "graduation-cap",
+            "pages": [
+              {
+                "title": "Courses and Programs",
+                "path": "courses",
+                "icon": "book-open"
+              },
+              {
+                "title": "Admissions",
+                "path": "admissions",
+                "icon": "user-plus"
+              }
+            ]
+          },
+          {
+            "group": "Campus Life",
+            "icon": "building",
+            "pages": [
+              {
+                "title": "Facilities",
+                "path": "facilities",
+                "icon": "home"
+              },
+              {
+                "title": "Placements",
+                "path": "placements",
+                "icon": "briefcase"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "icon": "code",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "icon": "terminal",
+            "openapi": "openapi.yaml"
+          }
+        ]
+      },
+      {
+        "tab": "Changelog",
+        "icon": "clock",
+        "pages": [
+          {
+            "title": "Release History",
+            "path": "changelog",
+            "icon": "history"
+          }
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "robots:index": true,
+    "robots:follow": true
+  }
+}

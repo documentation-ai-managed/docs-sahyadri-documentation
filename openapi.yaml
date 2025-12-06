@@ -1,0 +1,174 @@
+openapi: '3.0.0'
+info:
+  version: 1.0.0
+  title: Sahyadri College API
+  license:
+    name: MIT
+servers:
+  - url: https://api.sahyadri.edu/v1
+paths:
+  /courses:
+    get:
+      summary: List all courses offered by the college
+      operationId: listCourses
+      parameters:
+        - name: limit
+          in: query
+          description: How many courses to return at one time (max 100)
+          required: false
+          schema:
+            type: integer
+            format: int32
+      responses:
+        200:
+          description: A paged array of courses
+          headers:
+            x-next:
+              description: A link to the next page of responses
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Courses'
+        default:
+          description: unexpected error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Create a new course in the college system
+      operationId: createCourses
+      responses:
+        201:
+          description: Course created successfully
+        default:
+          description: unexpected error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /courses/{courseId}:
+    get:
+      summary: Retrieve details of a specific course by its unique identifier
+      operationId: showCourseById
+      parameters:
+        - name: courseId
+          in: path
+          required: true
+          description: The unique identifier of the course to retrieve
+          schema:
+            type: string
+      responses:
+        200:
+          description: Detailed information about the requested course
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Courses'
+        default:
+          description: unexpected error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /students:
+    get:
+      summary: Retrieve a list of all enrolled students with their basic information
+      operationId: listStudents
+      parameters:
+        - name: limit
+          in: query
+          description: Maximum number of student records to return (up to 100)
+          required: false
+          schema:
+            type: integer
+            format: int32
+      responses:
+        200:
+          description: A paginated collection of student records
+          headers:
+            x-next:
+              description: Link to retrieve the next set of results
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Students'
+        default:
+          description: An error occurred while processing the request
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Register a new student in the college database
+      operationId: createStudents
+      responses:
+        201:
+          description: Student registration completed successfully
+        default:
+          description: Registration failed due to an unexpected error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admissions:
+    post:
+      summary: Submit a new admission application for prospective students
+      operationId: createAdmissions
+      responses:
+        201:
+          description: Admission application received and processed
+        default:
+          description: Application submission encountered an error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  schemas:
+    Course:
+      required:
+        - id
+        - name
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+        department:
+          type: string
+    Courses:
+      type: array
+      items:
+        $ref: '#/components/schemas/Course'
+    Student:
+      required:
+        - id
+        - name
+      properties:
+        id:
+          type: integer
+          format: int64
+        name:
+          type: string
+        course:
+          type: string
+    Students:
+      type: array
+      items:
+        $ref: '#/components/schemas/Student'
+    Error:
+      required:
+        - code
+        - message
+      properties:
+        code:
+          type: integer
+          format: int32
+        message:
+          type: string

@@ -1,0 +1,120 @@
+---
+title: Admissions
+description: Complete guide to admission processes and requirements at Sahyadri College
+---
+
+## Admission Process Overview
+
+Sahyadri College follows a transparent and merit-based admission process for all programs. We welcome applications from eligible candidates who demonstrate academic excellence and potential for growth.
+
+<Columns cols={2}>
+  <Card title="Undergraduate Admissions" icon="user-plus" href="#undergraduate-admissions">
+    Information on BE program admissions including eligibility and application steps.
+  </Card>
+  <Card title="Postgraduate Admissions" icon="user-check" href="#postgraduate-admissions">
+    Details for M.Tech, MBA, and M.Sc. admissions with specialization options.
+  </Card>
+</Columns>
+
+## Undergraduate Admissions
+
+Admission to BE programs requires a strong foundation in science and mathematics. We consider academic performance, entrance exam scores, and personal interviews.
+
+| Program | Eligibility | Entrance Exam |
+|---------|-------------|---------------|
+| BE Civil | 10+2 PCM, 45% | CET/COMEDK |
+| BE CSE | 10+2 PCM, 45% | CET/COMEDK |
+| BE ECE | 10+2 PCM, 45% | CET/COMEDK |
+| BE Mechanical | 10+2 PCM, 45% | CET/COMEDK |
+
+<Steps>
+  <Step title="Check Eligibility" icon="clipboard-check">
+    Ensure you meet the minimum academic requirements and entrance exam criteria.
+  </Step>
+  <Step title="Apply Online" icon="globe">
+    Submit your application through our official website with required documents.
+  </Step>
+  <Step title="Entrance Exam" icon="file-text">
+    Appear for relevant entrance examinations like CET or COMEDK.
+  </Step>
+  <Step title="Counseling" icon="message-square">
+    Participate in counseling sessions for seat allocation and program selection.
+  </Step>
+  <Step title="Document Verification" icon="check-circle">
+    Complete document verification and fee payment to secure admission.
+  </Step>
+</Steps>
+
+## Postgraduate Admissions
+
+Our master's programs require a bachelor's degree in the relevant field. Selection includes entrance tests, academic records, and interviews.
+
+<Tabs>
+  <Tab title="M.Tech" icon="cog">
+    Requires BE/B.Tech in relevant discipline. Entrance: GATE/PGCET. Duration: 2 years.
+  </Tab>
+  <Tab title="MBA" icon="briefcase">
+    Bachelor's degree in any discipline. Entrance: CAT/MAT/KMAT. Duration: 2 years.
+  </Tab>
+  <Tab title="M.Sc." icon="flask">
+    Bachelor's in Science. Entrance: PGCET. Duration: 2 years.
+  </Tab>
+</Tabs>
+
+<CodeGroup tabs="Python,Java">
+  ```python
+# Admission eligibility checker
+def check_eligibility(marks, exam_score):
+    if marks >= 45 and exam_score >= 50:
+        return "Eligible for admission"
+    return "Not eligible"
+
+print(check_eligibility(60, 75))
+  ```
+  ```java
+// Simple admission application class
+public class AdmissionApplication {
+    private String applicantName;
+    private String program;
+    
+    public AdmissionApplication(String name, String prog) {
+        this.applicantName = name;
+        this.program = prog;
+    }
+    
+    public void submit() {
+        System.out.println(applicantName + " applied for " + program);
+    }
+}
+  ```
+</CodeGroup>
+
+<Callout kind="alert">
+  Application deadlines vary by program. Check our website for current dates and requirements.
+</Callout>
+
+<Expandable title="Required Documents" default-open="false">
+  - Academic certificates (10th, 12th, degree)
+  - Entrance exam scorecard
+  - ID proof and photographs
+  - Migration certificate (if applicable)
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Scholarships" default-open="true">
+    Merit-based scholarships available for outstanding performers. Contact admissions office for details.
+  </Expandable>
+  <Expandable title="International Students" default-open="false">
+    Special admission process for international applicants including visa and eligibility verification.
+  </Expandable>
+</ExpandableGroup>
+
+<Update label="2024-08-20" description="Admission Policy Update" tags={["improvement"]}>
+
+## New Admission Guidelines
+
+- Online application portal enhancements
+- Flexible payment options
+- Extended counseling sessions
+
+</Update>

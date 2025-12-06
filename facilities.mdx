@@ -1,0 +1,114 @@
+---
+title: Facilities
+description: Comprehensive overview of campus facilities and resources at Sahyadri College
+---
+
+## Campus Facilities
+
+Sahyadri College provides state-of-the-art facilities to support academic excellence and holistic development. Our infrastructure includes modern classrooms, advanced laboratories, and recreational spaces.
+
+<Columns cols={3}>
+  <Card title="Academic Buildings" icon="building" href="#academic">
+    Well-equipped classrooms and lecture halls with modern teaching aids.
+  </Card>
+  <Card title="Laboratories" icon="flask" href="#labs">
+    Specialized labs for engineering and science experiments.
+  </Card>
+  <Card title="Library" icon="book" href="#library">
+    Extensive collection of books, journals, and digital resources.
+  </Card>
+</Columns>
+
+## Academic Facilities
+
+Our academic buildings feature smart classrooms, audio-visual equipment, and interactive learning environments. All facilities are designed to enhance the learning experience.
+
+| Facility | Features | Capacity |
+|----------|----------|----------|
+| Classrooms | Projectors, whiteboards | 60-120 students |
+| Lecture Halls | Sound systems, seating | 200-300 students |
+| Seminar Rooms | Discussion setups | 50 students |
+
+<Tabs>
+  <Tab title="Engineering Labs" icon="cpu">
+    Computer labs, electronics workshops, and mechanical workshops with latest equipment.
+  </Tab>
+  <Tab title="Science Labs" icon="microscope">
+    Chemistry, physics, and biology labs with modern instruments and safety protocols.
+  </Tab>
+  <Tab title="Business Labs" icon="briefcase">
+    Computer labs for MBA students with business software and simulation tools.
+  </Tab>
+</Tabs>
+
+## Sports and Recreation
+
+Sahyadri College emphasizes physical fitness and extracurricular activities. Our sports facilities include a cricket academy and various indoor and outdoor games.
+
+<Steps>
+  <Step title="Cricket Academy" icon="cricket">
+    Professional coaching and training facilities for aspiring cricketers.
+  </Step>
+  <Step title="Gymnasium" icon="dumbbell">
+    Fully equipped gym with modern fitness equipment.
+  </Step>
+  <Step title="Sports Grounds" icon="field">
+    Basketball courts, volleyball courts, and football fields.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+// Facility booking system simulation
+const facilities = {
+    'lab': 'Engineering Lab',
+    'gym': 'Gymnasium'
+};
+
+function bookFacility(facilityId, date) {
+    return `Booked ${facilities[facilityId]} for ${date}`;
+}
+
+console.log(bookFacility('lab', '2024-10-15'));
+  ```
+  ```python
+# Resource allocation class
+class FacilityManager:
+    def __init__(self):
+        self.resources = {}
+    
+    def allocate(self, facility, student_id):
+        self.resources[facility] = student_id
+        print(f"Allocated {facility} to student {student_id}")
+
+manager = FacilityManager()
+manager.allocate("Computer Lab", "S123")
+  ```
+</CodeGroup>
+
+<Callout kind="info">
+  All facilities are maintained to high standards and are accessible during college hours.
+</Callout>
+
+<Expandable title="Hostel Accommodations" default-open="false">
+  Separate hostels for boys and girls with mess facilities, internet access, and security.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Library Resources" default-open="true">
+    Over 50,000 books, online journals, and e-learning platforms for comprehensive research.
+  </Expandable>
+  <Expandable title="IT Infrastructure" default-open="false">
+    High-speed internet, Wi-Fi campus, and computer centers with latest software.
+  </Expandable>
+</ExpandableGroup>
+
+<Update label="2024-07-10" description="Facility Upgrade" tags={["improvement"]}>
+
+## Infrastructure Improvements
+
+- Upgraded laboratory equipment
+- Enhanced Wi-Fi coverage
+- New recreational facilities
+
+</Update>
